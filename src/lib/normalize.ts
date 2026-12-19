@@ -29,3 +29,11 @@ export function normalize(s: string): string {
 export function looseKey(normalized: string): string {
   return normalized.replace(/[^a-z0-9]/g, '');
 }
+
+/**
+ * Clave de coincidencia: como looseKey, pero además ignora «and», «(and)» y «&»
+ * («Aqua (and) Glycerin» y «Aqua & Glycerin» comparten clave).
+ */
+export function matchKey(normalized: string): string {
+  return looseKey(normalized.replace(/\(\s*and\s*\)|\band\b|&/g, ' '));
+}

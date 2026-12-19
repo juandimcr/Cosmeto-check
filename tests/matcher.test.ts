@@ -38,11 +38,13 @@ describe('matcher', () => {
     expect(m.irritant.find('Parfum/Fragrance')?.inci).toBe('Parfum');
     expect(m.irritant.find('Parfum (Fragrance)')?.inci).toBe('Parfum');
   });
-  it('1,2-hexanediol no coincide con nada por error', () => {
-    expect(m.comedo.find('1,2-Hexanediol')).toBeUndefined();
+  it('1,2-hexanediol coincide solo consigo mismo, no con fragmentos', () => {
+    expect(m.comedo.find('1,2-Hexanediol')?.inci).toBe('1,2-Hexanediol');
+    expect(m.comedo.find('1,2')).toBeUndefined();
+    expect(m.comedo.find('2-Hexanediol')).toBeUndefined();
   });
   it('desconocidos', () => {
-    expect(m.comedo.find('Aqua')).toBeUndefined();
+    expect(m.comedo.find('Xyzzy Plorbo Extract')).toBeUndefined();
     expect(m.pregnancy.find('Aqua')).toBeUndefined();
   });
   it('embarazo', () => {

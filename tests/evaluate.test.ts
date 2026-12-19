@@ -44,10 +44,12 @@ describe('evaluación', () => {
     expect(r.pores.level).toBe('low');
   });
   it('sin coincidencias → ninguno', () => {
-    const r = evaluateText('Aqua, Glycerin, Panthenol');
+    const r = evaluateText('Aqua, Glycerin, Panthenol, Xyzzy Plorbo');
     expect(r.pores.level).toBe('none');
     expect(r.pores.count).toBe(0);
-    expect(r.items.find((i) => i.name === 'Aqua')?.matched).toBe(false);
+    expect(r.items.find((i) => i.name === 'Aqua')?.comedo?.level).toBe('none');
+    expect(r.items.find((i) => i.name === 'Xyzzy Plorbo')?.matched).toBe(false);
+    expect(r.unrecognized).toBe(1);
   });
   it('rangos: oleic acid 2-4 cuenta como alto', () => {
     const r = evaluateText('Aqua, Glycerin, Panthenol, Allantoin, Niacinamide, Oleic Acid');
