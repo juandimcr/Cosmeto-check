@@ -1,0 +1,2463 @@
+{
+ "version": 1,
+ "source": "Compilación propia a partir de tablas publicadas: Fulton JE Jr. (1976) Cutis 17; Fulton JE Jr. (1984) Arch Dermatol/Cutis; Morris WE, Kwan SC (1983) J Soc Cosmet Chem 34; Draelos ZD, DiNardo JC (2006) J Am Acad Dermatol 54; Lab Muffin (2019). Valores aproximados, orientativos.",
+ "scale": "0-5",
+ "comedogenic": [
+  {
+   "inci": "Isopropyl Myristate",
+   "aliases": [
+    "miristato de isopropilo",
+    "ipm"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Myristyl Myristate",
+   "aliases": [
+    "miristato de miristilo"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Isopropyl Isostearate",
+   "aliases": [
+    "isoestearato de isopropilo"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Isocetyl Stearate",
+   "aliases": [
+    "estearato de isocetilo"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Octyl Stearate",
+   "aliases": [
+    "ethylhexyl stearate",
+    "estearato de octilo",
+    "estearato de etilhexilo"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Laureth-4",
+   "aliases": [
+    "polyoxyethylene lauryl ether"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Oleth-3",
+   "aliases": [],
+   "grade": 5
+  },
+  {
+   "inci": "Algae Extract",
+   "aliases": [
+    "extracto de alga",
+    "extracto de algas",
+    "seaweed extract"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Carrageenan",
+   "aliases": [
+    "carragenano",
+    "carragenina",
+    "chondrus crispus",
+    "chondrus crispus extract",
+    "irish moss"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Wheat Germ Oil",
+   "aliases": [
+    "triticum vulgare germ oil",
+    "triticum vulgare (wheat) germ oil",
+    "aceite de germen de trigo"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Sodium Lauryl Sulfate",
+   "aliases": [
+    "sls",
+    "laurilsulfato de sodio",
+    "lauril sulfato de sodio"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Potassium Chloride",
+   "aliases": [
+    "cloruro de potasio"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Sodium Chloride",
+   "aliases": [
+    "cloruro de sodio",
+    "sal",
+    "salt",
+    "sea salt",
+    "sal marina"
+   ],
+   "grade": 5
+  },
+  {
+   "inci": "Isopropyl Palmitate",
+   "aliases": [
+    "palmitato de isopropilo"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Isopropyl Linoleate",
+   "aliases": [
+    "linoleato de isopropilo"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Ethylhexyl Palmitate",
+   "aliases": [
+    "octyl palmitate",
+    "palmitato de etilhexilo",
+    "palmitato de octilo",
+    "2-ethylhexyl palmitate"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Cetyl Acetate",
+   "aliases": [
+    "acetato de cetilo"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Acetylated Lanolin",
+   "aliases": [
+    "lanolina acetilada"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Acetylated Lanolin Alcohol",
+   "aliases": [
+    "alcohol de lanolina acetilado"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Decyl Oleate",
+   "aliases": [
+    "oleato de decilo"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Isodecyl Oleate",
+   "aliases": [
+    "oleato de isodecilo"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Isocetyl Alcohol",
+   "aliases": [
+    "alcohol isocetilico"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Oleyl Alcohol",
+   "aliases": [
+    "alcohol oleilico"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "PPG-2 Myristyl Ether Propionate",
+   "aliases": [],
+   "grade": 4
+  },
+  {
+   "inci": "Lauric Acid",
+   "aliases": [
+    "acido laurico"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Cocos Nucifera Oil",
+   "aliases": [
+    "coconut oil",
+    "aceite de coco",
+    "cocos nucifera (coconut) oil",
+    "aceite de coco virgen"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Theobroma Cacao Seed Butter",
+   "aliases": [
+    "cocoa butter",
+    "manteca de cacao",
+    "theobroma cacao butter",
+    "theobroma cacao (cocoa) seed butter"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Linum Usitatissimum Seed Oil",
+   "aliases": [
+    "linseed oil",
+    "flaxseed oil",
+    "aceite de lino",
+    "aceite de linaza",
+    "linum usitatissimum (linseed) seed oil"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Cocoa Butter Substitute",
+   "aliases": [],
+   "grade": 4
+  },
+  {
+   "inci": "Myristic Acid",
+   "aliases": [
+    "acido miristico"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Isostearic Acid",
+   "aliases": [
+    "acido isoestearico"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Butyl Stearate",
+   "aliases": [
+    "estearato de butilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Isostearyl Neopentanoate",
+   "aliases": [
+    "neopentanoato de isoestearilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Isostearyl Isostearate",
+   "aliases": [
+    "isoestearato de isoestearilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Isostearyl Alcohol",
+   "aliases": [
+    "alcohol isoestearilico"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Stearic Acid",
+   "aliases": [
+    "acido estearico"
+   ],
+   "grade": "2-3"
+  },
+  {
+   "inci": "Glyceryl Stearate SE",
+   "aliases": [
+    "estearato de glicerilo se"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Sorbitan Oleate",
+   "aliases": [
+    "oleato de sorbitan"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Sorbitan Isostearate",
+   "aliases": [
+    "isoestearato de sorbitan"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Glyceryl Monostearate",
+   "aliases": [
+    "monoestearato de glicerilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Propylene Glycol Dicaprylate/Dicaprate",
+   "aliases": [
+    "propylene glycol dicaprylate dicaprate"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Isopropyl Lanolate",
+   "aliases": [],
+   "grade": 3
+  },
+  {
+   "inci": "Lanolin Oil",
+   "aliases": [
+    "aceite de lanolina"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Lanolin",
+   "aliases": [
+    "lanolina",
+    "anhydrous lanolin",
+    "lanolina anhidra"
+   ],
+   "grade": "0-2"
+  },
+  {
+   "inci": "Lanolin Alcohol",
+   "aliases": [
+    "alcohol de lanolina",
+    "wool alcohol"
+   ],
+   "grade": "0-2"
+  },
+  {
+   "inci": "Lanolin Wax",
+   "aliases": [
+    "cera de lanolina"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Glycine Soja Oil",
+   "aliases": [
+    "soybean oil",
+    "aceite de soja",
+    "glycine soja (soybean) oil"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Gossypium Herbaceum Seed Oil",
+   "aliases": [
+    "cottonseed oil",
+    "aceite de semilla de algodon",
+    "gossypium herbaceum (cotton) seed oil"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Zea Mays Oil",
+   "aliases": [
+    "corn oil",
+    "aceite de maiz",
+    "zea mays (corn) oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Persea Gratissima Oil",
+   "aliases": [
+    "avocado oil",
+    "aceite de aguacate",
+    "persea gratissima (avocado) oil"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Arachis Hypogaea Oil",
+   "aliases": [
+    "peanut oil",
+    "aceite de cacahuete",
+    "aceite de mani",
+    "arachis hypogaea (peanut) oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Sesamum Indicum Seed Oil",
+   "aliases": [
+    "sesame oil",
+    "aceite de sesamo",
+    "sesamum indicum (sesame) seed oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Olea Europaea Fruit Oil",
+   "aliases": [
+    "olive oil",
+    "aceite de oliva",
+    "olea europaea (olive) fruit oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Prunus Amygdalus Dulcis Oil",
+   "aliases": [
+    "sweet almond oil",
+    "aceite de almendras dulces",
+    "prunus amygdalus dulcis (sweet almond) oil",
+    "aceite de almendra"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Prunus Armeniaca Kernel Oil",
+   "aliases": [
+    "apricot kernel oil",
+    "aceite de hueso de albaricoque",
+    "aceite de semilla de albaricoque",
+    "prunus armeniaca (apricot) kernel oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Simmondsia Chinensis Seed Oil",
+   "aliases": [
+    "jojoba oil",
+    "aceite de jojoba",
+    "simmondsia chinensis (jojoba) seed oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Ricinus Communis Seed Oil",
+   "aliases": [
+    "castor oil",
+    "aceite de ricino",
+    "ricinus communis (castor) seed oil"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Vitis Vinifera Seed Oil",
+   "aliases": [
+    "grapeseed oil",
+    "aceite de pepita de uva",
+    "aceite de semilla de uva",
+    "vitis vinifera (grape) seed oil"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Rosa Canina Fruit Oil",
+   "aliases": [
+    "rosehip oil",
+    "aceite de rosa mosqueta",
+    "rosa canina (rose hip) fruit oil",
+    "rosa rubiginosa seed oil"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Helianthus Annuus Seed Oil",
+   "aliases": [
+    "sunflower oil",
+    "aceite de girasol",
+    "helianthus annuus (sunflower) seed oil"
+   ],
+   "grade": "0-2"
+  },
+  {
+   "inci": "Carthamus Tinctorius Seed Oil",
+   "aliases": [
+    "safflower oil",
+    "aceite de cartamo",
+    "carthamus tinctorius (safflower) seed oil"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Cannabis Sativa Seed Oil",
+   "aliases": [
+    "hemp seed oil",
+    "aceite de semilla de canamo",
+    "aceite de canamo"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Argania Spinosa Kernel Oil",
+   "aliases": [
+    "argan oil",
+    "aceite de argan",
+    "argania spinosa (argan) kernel oil"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Butyrospermum Parkii Butter",
+   "aliases": [
+    "shea butter",
+    "manteca de karite",
+    "butyrospermum parkii (shea) butter",
+    "manteca de shea",
+    "mantequilla de karite"
+   ],
+   "grade": "0-2"
+  },
+  {
+   "inci": "Mangifera Indica Seed Butter",
+   "aliases": [
+    "mango butter",
+    "manteca de mango"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Oenothera Biennis Oil",
+   "aliases": [
+    "evening primrose oil",
+    "aceite de onagra",
+    "oenothera biennis (evening primrose) oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Borago Officinalis Seed Oil",
+   "aliases": [
+    "borage oil",
+    "aceite de borraja"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Macadamia Ternifolia Seed Oil",
+   "aliases": [
+    "macadamia oil",
+    "aceite de macadamia",
+    "macadamia integrifolia seed oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Camellia Sinensis Seed Oil",
+   "aliases": [
+    "camellia oil",
+    "aceite de camelia",
+    "camellia oleifera seed oil"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Prunus Persica Kernel Oil",
+   "aliases": [
+    "peach kernel oil",
+    "aceite de hueso de melocoton"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Elaeis Guineensis Oil",
+   "aliases": [
+    "palm oil",
+    "aceite de palma",
+    "elaeis guineensis (palm) oil"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Elaeis Guineensis Kernel Oil",
+   "aliases": [
+    "palm kernel oil",
+    "aceite de palmiste"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Mineral Oil",
+   "aliases": [
+    "paraffinum liquidum",
+    "aceite mineral",
+    "liquid paraffin",
+    "parafina liquida"
+   ],
+   "grade": "0-3"
+  },
+  {
+   "inci": "Petrolatum",
+   "aliases": [
+    "vaselina",
+    "petroleum jelly",
+    "vaselina filante"
+   ],
+   "grade": "0-2"
+  },
+  {
+   "inci": "Paraffin",
+   "aliases": [
+    "parafina"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Microcrystalline Wax",
+   "aliases": [
+    "cera microcristalina",
+    "cera microcrystallina"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Ozokerite",
+   "aliases": [
+    "ceresina",
+    "cera de ozoquerita"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Cera Alba",
+   "aliases": [
+    "beeswax",
+    "cera de abeja",
+    "cera alba (beeswax)"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Copernicia Cerifera Wax",
+   "aliases": [
+    "carnauba wax",
+    "cera de carnauba"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Candelilla Cera",
+   "aliases": [
+    "candelilla wax",
+    "cera de candelilla",
+    "euphorbia cerifera wax"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Squalane",
+   "aliases": [
+    "escualano",
+    "squalano"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Squalene",
+   "aliases": [
+    "escualeno"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Dimethicone",
+   "aliases": [
+    "dimeticona",
+    "polydimethylsiloxane"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Cyclopentasiloxane",
+   "aliases": [
+    "ciclopentasiloxano",
+    "d5"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Cyclomethicone",
+   "aliases": [
+    "ciclometicona"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Cetyl Alcohol",
+   "aliases": [
+    "alcohol cetilico",
+    "1-hexadecanol"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Stearyl Alcohol",
+   "aliases": [
+    "alcohol estearilico",
+    "1-octadecanol"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Cetearyl Alcohol",
+   "aliases": [
+    "alcohol cetearilico",
+    "cetostearyl alcohol"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Palmitic Acid",
+   "aliases": [
+    "acido palmitico"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Oleic Acid",
+   "aliases": [
+    "acido oleico"
+   ],
+   "grade": "2-4"
+  },
+  {
+   "inci": "Cetyl Palmitate",
+   "aliases": [
+    "palmitato de cetilo"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Glyceryl Stearate",
+   "aliases": [
+    "estearato de glicerilo"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Glyceryl Oleate",
+   "aliases": [
+    "oleato de glicerilo"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Ceteareth-20",
+   "aliases": [
+    "ceteareth 20"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Steareth-2",
+   "aliases": [
+    "steareth 2"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Steareth-10",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Isopropyl Stearate",
+   "aliases": [
+    "estearato de isopropilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Octyldodecanol",
+   "aliases": [
+    "octildodecanol",
+    "2-octyldodecanol"
+   ],
+   "grade": "0-2"
+  },
+  {
+   "inci": "Caprylic/Capric Triglyceride",
+   "aliases": [
+    "caprylic capric triglyceride",
+    "triglicerido caprilico/caprico",
+    "trigliceridos caprilico caprico",
+    "mct",
+    "triglicerido caprilico capric"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Coco-Caprylate/Caprate",
+   "aliases": [
+    "coco caprylate caprate"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Cocoyl Caprylocaprate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Isononyl Isononanoate",
+   "aliases": [
+    "isononanoato de isononilo"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Decyl Cocoate",
+   "aliases": [],
+   "grade": 3
+  },
+  {
+   "inci": "Dioctyl Succinate",
+   "aliases": [
+    "diethylhexyl succinate",
+    "succinato de dietilhexilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Diisopropyl Sebacate",
+   "aliases": [
+    "sebacato de diisopropilo"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Diisopropyl Adipate",
+   "aliases": [
+    "adipato de diisopropilo"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Butylene Glycol",
+   "aliases": [
+    "butilenglicol",
+    "1,3-butanediol",
+    "1,3-butylene glycol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Propylene Glycol",
+   "aliases": [
+    "propilenglicol",
+    "propano-1,2-diol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Glycerin",
+   "aliases": [
+    "glicerina",
+    "glycerol",
+    "glicerol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Hyaluronic Acid",
+   "aliases": [
+    "acido hialuronico"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Sodium Hyaluronate",
+   "aliases": [
+    "hialuronato de sodio"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Panthenol",
+   "aliases": [
+    "pantenol",
+    "provitamina b5",
+    "dexpanthenol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Allantoin",
+   "aliases": [
+    "alantoina"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Niacinamide",
+   "aliases": [
+    "niacinamida",
+    "nicotinamide",
+    "vitamina b3"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Tocopherol",
+   "aliases": [
+    "vitamina e",
+    "tocoferol",
+    "d-alpha-tocopherol"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Tocopheryl Acetate",
+   "aliases": [
+    "acetato de tocoferilo",
+    "vitamin e acetate",
+    "acetato de vitamina e"
+   ],
+   "grade": "0-2"
+  },
+  {
+   "inci": "Ascorbic Acid",
+   "aliases": [
+    "acido ascorbico",
+    "vitamin c",
+    "vitamina c"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Aloe Barbadensis Leaf Juice",
+   "aliases": [
+    "aloe vera",
+    "aloe barbadensis",
+    "aloe barbadensis leaf extract",
+    "jugo de aloe vera",
+    "aloe barbadensis leaf juice powder"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Titanium Dioxide",
+   "aliases": [
+    "dioxido de titanio",
+    "ci 77891"
+   ],
+   "grade": "0-3"
+  },
+  {
+   "inci": "Zinc Oxide",
+   "aliases": [
+    "oxido de zinc",
+    "ci 77947"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Iron Oxides",
+   "aliases": [
+    "oxidos de hierro",
+    "ci 77491",
+    "ci 77492",
+    "ci 77499"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Talc",
+   "aliases": [
+    "talco"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Mica",
+   "aliases": [
+    "ci 77019"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Kaolin",
+   "aliases": [
+    "caolin",
+    "arcilla blanca",
+    "china clay"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Bentonite",
+   "aliases": [
+    "bentonita"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Silica",
+   "aliases": [
+    "silice",
+    "silicon dioxide",
+    "dioxido de silicio"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Magnesium Stearate",
+   "aliases": [
+    "estearato de magnesio"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Zinc Stearate",
+   "aliases": [
+    "estearato de zinc"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Aluminum Starch Octenylsuccinate",
+   "aliases": [],
+   "grade": 0
+  },
+  {
+   "inci": "Isododecane",
+   "aliases": [
+    "isododecano"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Hydrogenated Polyisobutene",
+   "aliases": [
+    "polisobuteno hidrogenado",
+    "polyisobutene"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Jojoba Esters",
+   "aliases": [
+    "esteres de jojoba"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Bisabolol",
+   "aliases": [
+    "bisabolol alfa",
+    "levomenol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Beta-Glucan",
+   "aliases": [
+    "betaglucano",
+    "beta glucan"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Sodium PCA",
+   "aliases": [
+    "pca de sodio",
+    "pca sodico"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Urea",
+   "aliases": [
+    "urea"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Lactic Acid",
+   "aliases": [
+    "acido lactico"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Glycolic Acid",
+   "aliases": [
+    "acido glicolico"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Salicylic Acid",
+   "aliases": [
+    "acido salicilico",
+    "bha"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Azelaic Acid",
+   "aliases": [
+    "acido azelaico"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Benzoyl Peroxide",
+   "aliases": [
+    "peroxido de benzoilo"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Sulfur",
+   "aliases": [
+    "azufre"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Retinol",
+   "aliases": [
+    "vitamina a"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Phenoxyethanol",
+   "aliases": [
+    "fenoxietanol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Ethylhexylglycerin",
+   "aliases": [
+    "etilhexilglicerina"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Xanthan Gum",
+   "aliases": [
+    "goma xantana",
+    "goma de xantano"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Carbomer",
+   "aliases": [
+    "carbomero"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Cellulose Gum",
+   "aliases": [
+    "carboximetilcelulosa",
+    "carboxymethylcellulose"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Polysorbate 20",
+   "aliases": [
+    "polisorbato 20"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Polysorbate 60",
+   "aliases": [
+    "polisorbato 60"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Polysorbate 80",
+   "aliases": [
+    "polisorbato 80"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Sodium Stearoyl Lactylate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Ceramide NP",
+   "aliases": [
+    "ceramida np",
+    "ceramide 3",
+    "ceramida 3"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Cholesterol",
+   "aliases": [
+    "colesterol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Triethanolamine",
+   "aliases": [
+    "trietanolamina",
+    "tea"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Sodium Laureth Sulfate",
+   "aliases": [
+    "laureth sulfato de sodio",
+    "sles"
+   ],
+   "grade": "0-1"
+  },
+  {
+   "inci": "Cocamidopropyl Betaine",
+   "aliases": [
+    "cocamidopropil betaina"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Coco-Glucoside",
+   "aliases": [
+    "coco glucosido"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Decyl Glucoside",
+   "aliases": [
+    "decil glucosido"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Sodium Cocoyl Isethionate",
+   "aliases": [
+    "cocoil isetionato de sodio"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Sodium Cocoate",
+   "aliases": [
+    "cocoato de sodio"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Sodium Tallowate",
+   "aliases": [
+    "sebo de sodio",
+    "tallowato de sodio"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Sodium Stearate",
+   "aliases": [
+    "estearato de sodio"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Potassium Cocoate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Polyglyceryl-3 Diisostearate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Polyglyceryl-3 Polyricinoleate",
+   "aliases": [],
+   "grade": 0
+  },
+  {
+   "inci": "PEG-100 Stearate",
+   "aliases": [
+    "peg 100 estearato"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "PEG-40 Stearate",
+   "aliases": [],
+   "grade": 1
+  },
+  {
+   "inci": "PEG-8 Stearate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Ethylhexyl Stearate",
+   "aliases": [],
+   "grade": 5
+  },
+  {
+   "inci": "Ethylhexyl Hydroxystearate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Hydrogenated Vegetable Oil",
+   "aliases": [
+    "aceite vegetal hidrogenado"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Hydrogenated Coconut Oil",
+   "aliases": [
+    "aceite de coco hidrogenado"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Butyrospermum Parkii Oil",
+   "aliases": [
+    "shea oil",
+    "aceite de karite"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Cocos Nucifera Fruit Juice",
+   "aliases": [
+    "agua de coco",
+    "coconut water"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Coconut Alkanes",
+   "aliases": [
+    "alcanos de coco"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Cetyl Esters",
+   "aliases": [
+    "esteres de cetilo"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Cetyl Ricinoleate",
+   "aliases": [],
+   "grade": 1
+  },
+  {
+   "inci": "Myristyl Lactate",
+   "aliases": [
+    "lactato de miristilo"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "Myristyl Alcohol",
+   "aliases": [
+    "alcohol miristilico"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Lauryl Alcohol",
+   "aliases": [
+    "alcohol laurilico"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Behenyl Alcohol",
+   "aliases": [
+    "alcohol behenilico"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Caprylyl Glycol",
+   "aliases": [
+    "caprililglicol",
+    "caprilil glicol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Hexylene Glycol",
+   "aliases": [
+    "hexilenglicol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Pentylene Glycol",
+   "aliases": [
+    "pentilenglicol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Sorbitol",
+   "aliases": [
+    "sorbitol"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Dextrin",
+   "aliases": [
+    "dextrina"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Starch",
+   "aliases": [
+    "almidon"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Zea Mays Starch",
+   "aliases": [
+    "corn starch",
+    "almidon de maiz"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Oryza Sativa Starch",
+   "aliases": [
+    "rice starch",
+    "almidon de arroz"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Colloidal Oatmeal",
+   "aliases": [
+    "avena coloidal",
+    "avena sativa",
+    "avena sativa kernel flour",
+    "avena sativa (oat) kernel flour"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Camellia Sinensis Leaf Extract",
+   "aliases": [
+    "green tea extract",
+    "extracto de te verde",
+    "camellia sinensis (green tea) leaf extract"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Centella Asiatica Extract",
+   "aliases": [
+    "centella asiatica",
+    "extracto de centella asiatica",
+    "gotu kola",
+    "cica"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "Propolis Extract",
+   "aliases": [
+    "propolis",
+    "propoleo",
+    "extracto de propoleo",
+    "propolis cera"
+   ],
+   "grade": 2
+  },
+  {
+   "inci": "Honey",
+   "aliases": [
+    "miel",
+    "mel"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Soy Lecithin",
+   "aliases": [
+    "lecitina de soja",
+    "lecithin",
+    "lecitina"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "D&C Red 3",
+   "aliases": [
+    "ci 45430",
+    "rojo 3"
+   ],
+   "grade": 4
+  },
+  {
+   "inci": "D&C Red 17",
+   "aliases": [
+    "ci 26100"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "D&C Red 30",
+   "aliases": [
+    "ci 73360"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "D&C Red 36",
+   "aliases": [
+    "ci 12085"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "D&C Red 40",
+   "aliases": [
+    "ci 16035",
+    "allura red"
+   ],
+   "grade": 0
+  },
+  {
+   "inci": "D&C Yellow 5",
+   "aliases": [
+    "ci 19140",
+    "tartrazina",
+    "tartrazine"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Ci 15850",
+   "aliases": [
+    "d&c red 6",
+    "d&c red 7",
+    "d&c red 34"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Ci 15880",
+   "aliases": [
+    "d&c red 34"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Ci 15985",
+   "aliases": [
+    "d&c yellow 6"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Ci 42090",
+   "aliases": [
+    "fd&c blue 1"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Hydrolyzed Wheat Protein",
+   "aliases": [
+    "proteina de trigo hidrolizada"
+   ],
+   "grade": 1
+  },
+  {
+   "inci": "Pentaerythrityl Tetraisostearate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Trimethylolpropane Triisostearate",
+   "aliases": [],
+   "grade": 2
+  },
+  {
+   "inci": "Tridecyl Stearate",
+   "aliases": [
+    "estearato de tridecilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Tridecyl Myristate",
+   "aliases": [
+    "miristato de tridecilo"
+   ],
+   "grade": 3
+  },
+  {
+   "inci": "Isopropyl Myristate Myristyl Alcohol",
+   "aliases": [],
+   "grade": 3
+  },
+  {
+   "inci": "Stearyl Heptanoate",
+   "aliases": [],
+   "grade": 3
+  },
+  {
+   "inci": "Octyl Palmitate",
+   "aliases": [],
+   "grade": 4
+  }
+ ],
+ "irritants": [
+  {
+   "inci": "Parfum",
+   "aliases": [
+    "fragancia",
+    "perfume",
+    "fragrance",
+    "aroma",
+    "parfume"
+   ],
+   "reason": "Las fragancias son una de las causas más frecuentes de dermatitis de contacto."
+  },
+  {
+   "inci": "Alcohol Denat.",
+   "aliases": [
+    "alcohol denat",
+    "alcohol desnaturalizado",
+    "denatured alcohol",
+    "sd alcohol",
+    "sd alcohol 40",
+    "sd alcohol 40-b",
+    "alcohol",
+    "ethanol",
+    "etanol",
+    "alcohol etilico"
+   ],
+   "reason": "El alcohol seca y puede irritar o debilitar la barrera cutánea."
+  },
+  {
+   "inci": "Isopropyl Alcohol",
+   "aliases": [
+    "alcohol isopropilico",
+    "isopropanol"
+   ],
+   "reason": "Disolvente que reseca e irrita en pieles sensibles."
+  },
+  {
+   "inci": "Limonene",
+   "aliases": [
+    "limoneno",
+    "d-limonene",
+    "dl-limonene"
+   ],
+   "reason": "Alérgeno de fragancia que puede irritar y sensibilizar al oxidarse."
+  },
+  {
+   "inci": "Linalool",
+   "aliases": [
+    "linalol"
+   ],
+   "reason": "Alérgeno de fragancia; se sensibiliza al oxidarse."
+  },
+  {
+   "inci": "Citral",
+   "aliases": [
+    "citral"
+   ],
+   "reason": "Alérgeno de fragancia con potencial irritante."
+  },
+  {
+   "inci": "Citronellol",
+   "aliases": [
+    "citronelol"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Geraniol",
+   "aliases": [
+    "geraniol"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Eugenol",
+   "aliases": [
+    "eugenol"
+   ],
+   "reason": "Alérgeno de fragancia e irritante en piel sensible."
+  },
+  {
+   "inci": "Hydroxycitronellal",
+   "aliases": [
+    "hidroxicitronelal"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Coumarin",
+   "aliases": [
+    "cumarina"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Benzyl Alcohol",
+   "aliases": [
+    "alcohol bencilico"
+   ],
+   "reason": "Conservante y fragancia que puede sensibilizar."
+  },
+  {
+   "inci": "Benzyl Salicylate",
+   "aliases": [
+    "salicilato de bencilo"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Benzyl Benzoate",
+   "aliases": [
+    "benzoato de bencilo"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Cinnamal",
+   "aliases": [
+    "cinamal",
+    "cinnamaldehyde",
+    "cinamaldehido"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Cinnamyl Alcohol",
+   "aliases": [
+    "alcohol cinamilico"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Alpha-Isomethyl Ionone",
+   "aliases": [
+    "alfa-isometil ionona",
+    "alpha isomethyl ionone"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Butylphenyl Methylpropional",
+   "aliases": [
+    "lilial",
+    "butilfenil metilpropional"
+   ],
+   "reason": "Alérgeno de fragancia (prohibido en la UE desde 2022)."
+  },
+  {
+   "inci": "Hexyl Cinnamal",
+   "aliases": [
+    "hexil cinamal",
+    "hexyl cinnamaldehyde"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Amyl Cinnamal",
+   "aliases": [
+    "amil cinamal"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Farnesol",
+   "aliases": [
+    "farnesol"
+   ],
+   "reason": "Alérgeno de fragancia."
+  },
+  {
+   "inci": "Menthol",
+   "aliases": [
+    "mentol"
+   ],
+   "reason": "Produce sensación de frío pero irrita y puede dañar la barrera."
+  },
+  {
+   "inci": "Camphor",
+   "aliases": [
+    "alcanfor"
+   ],
+   "reason": "Irritante en piel sensible."
+  },
+  {
+   "inci": "Peppermint Oil",
+   "aliases": [
+    "mentha piperita oil",
+    "mentha piperita (peppermint) oil",
+    "aceite de menta",
+    "aceite esencial de menta"
+   ],
+   "reason": "Aceite esencial con mentol, irritante."
+  },
+  {
+   "inci": "Lavandula Angustifolia Oil",
+   "aliases": [
+    "lavender oil",
+    "aceite de lavanda",
+    "lavandula angustifolia (lavender) oil",
+    "aceite esencial de lavanda"
+   ],
+   "reason": "Aceite esencial con linalol; puede sensibilizar."
+  },
+  {
+   "inci": "Citrus Aurantium Dulcis Oil",
+   "aliases": [
+    "orange oil",
+    "aceite de naranja",
+    "citrus sinensis peel oil",
+    "citrus aurantium dulcis (orange) peel oil"
+   ],
+   "reason": "Aceite esencial cítrico, fotosensibilizante e irritante."
+  },
+  {
+   "inci": "Citrus Limon Peel Oil",
+   "aliases": [
+    "lemon oil",
+    "aceite de limon",
+    "citrus limon (lemon) peel oil"
+   ],
+   "reason": "Aceite esencial cítrico, fotosensibilizante e irritante."
+  },
+  {
+   "inci": "Melaleuca Alternifolia Leaf Oil",
+   "aliases": [
+    "tea tree oil",
+    "aceite del arbol del te",
+    "melaleuca alternifolia (tea tree) leaf oil"
+   ],
+   "reason": "Aceite esencial que puede causar dermatitis de contacto."
+  },
+  {
+   "inci": "Eucalyptus Globulus Leaf Oil",
+   "aliases": [
+    "eucalyptus oil",
+    "aceite de eucalipto",
+    "eucalyptus globulus oil"
+   ],
+   "reason": "Aceite esencial irritante."
+  },
+  {
+   "inci": "Rosmarinus Officinalis Leaf Oil",
+   "aliases": [
+    "rosemary oil",
+    "aceite de romero",
+    "rosmarinus officinalis (rosemary) leaf oil"
+   ],
+   "reason": "Aceite esencial potencialmente irritante."
+  },
+  {
+   "inci": "Cymbopogon Schoenanthus Oil",
+   "aliases": [
+    "lemongrass oil",
+    "aceite de citronela",
+    "aceite de hierba limon",
+    "cymbopogon citratus oil"
+   ],
+   "reason": "Aceite esencial rico en citral."
+  },
+  {
+   "inci": "Cinnamomum Zeylanicum Bark Oil",
+   "aliases": [
+    "cinnamon oil",
+    "aceite de canela",
+    "cinnamomum cassia oil"
+   ],
+   "reason": "Aceite esencial muy irritante."
+  },
+  {
+   "inci": "Eugenia Caryophyllus Bud Oil",
+   "aliases": [
+    "clove oil",
+    "aceite de clavo"
+   ],
+   "reason": "Aceite esencial rico en eugenol."
+  },
+  {
+   "inci": "Pelargonium Graveolens Oil",
+   "aliases": [
+    "geranium oil",
+    "aceite de geranio"
+   ],
+   "reason": "Aceite esencial con geraniol y citronelol."
+  },
+  {
+   "inci": "Rosa Damascena Flower Oil",
+   "aliases": [
+    "rose oil",
+    "aceite de rosa",
+    "rosa damascena oil"
+   ],
+   "reason": "Aceite esencial con alérgenos de fragancia."
+  },
+  {
+   "inci": "Citrus Aurantifolia Oil",
+   "aliases": [
+    "lime oil",
+    "aceite de lima"
+   ],
+   "reason": "Aceite esencial cítrico, fotosensibilizante."
+  },
+  {
+   "inci": "Sodium Lauryl Sulfate",
+   "aliases": [
+    "sls",
+    "laurilsulfato de sodio",
+    "lauril sulfato de sodio"
+   ],
+   "reason": "Tensioactivo agresivo que reseca y puede irritar."
+  },
+  {
+   "inci": "Methylisothiazolinone",
+   "aliases": [
+    "mit",
+    "metilisotiazolinona",
+    "methylisothiazolinone (mit)"
+   ],
+   "reason": "Conservante con alta tasa de alergia de contacto."
+  },
+  {
+   "inci": "Methylchloroisothiazolinone",
+   "aliases": [
+    "mci",
+    "metilcloroisotiazolinona"
+   ],
+   "reason": "Conservante con alta tasa de alergia de contacto."
+  },
+  {
+   "inci": "Witch Hazel",
+   "aliases": [
+    "hamamelis virginiana",
+    "hamamelis virginiana water",
+    "hamamelis",
+    "agua de hamamelis",
+    "hamamelis virginiana (witch hazel) water"
+   ],
+   "reason": "Contiene taninos y a menudo alcohol; astringente que puede irritar."
+  },
+  {
+   "inci": "Sodium Hydroxide",
+   "aliases": [
+    "hidroxido de sodio",
+    "sosa caustica"
+   ],
+   "reason": "Alcalino; irrita en concentraciones altas."
+  },
+  {
+   "inci": "Glycolic Acid",
+   "aliases": [
+    "acido glicolico",
+    "aha"
+   ],
+   "reason": "Exfoliante ácido que puede irritar, sobre todo con otros activos."
+  },
+  {
+   "inci": "Lactic Acid",
+   "aliases": [
+    "acido lactico"
+   ],
+   "reason": "Exfoliante ácido que puede irritar."
+  },
+  {
+   "inci": "Salicylic Acid",
+   "aliases": [
+    "acido salicilico",
+    "bha"
+   ],
+   "reason": "Exfoliante; puede resecar e irritar."
+  },
+  {
+   "inci": "Benzoyl Peroxide",
+   "aliases": [
+    "peroxido de benzoilo"
+   ],
+   "reason": "Antiacnéico que reseca e irrita."
+  },
+  {
+   "inci": "Retinol",
+   "aliases": [
+    "vitamina a",
+    "retinol (vitamina a)"
+   ],
+   "reason": "Retinoide con irritación frecuente al iniciar su uso."
+  },
+  {
+   "inci": "Ascorbic Acid",
+   "aliases": [
+    "acido ascorbico",
+    "vitamina c",
+    "vitamin c"
+   ],
+   "reason": "En formulaciones ácidas y concentradas puede picar o irritar."
+  },
+  {
+   "inci": "Phenoxyethanol",
+   "aliases": [
+    "fenoxietanol"
+   ],
+   "reason": "Conservante bien tolerado en general, pero puede irritar en pieles muy sensibles."
+  },
+  {
+   "inci": "Ammonium Lauryl Sulfate",
+   "aliases": [
+    "laurilsulfato de amonio"
+   ],
+   "reason": "Tensioactivo agresivo."
+  },
+  {
+   "inci": "Cocamide DEA",
+   "aliases": [
+    "cocamida dea"
+   ],
+   "reason": "Tensioactivo que puede irritar."
+  },
+  {
+   "inci": "Triclosan",
+   "aliases": [
+    "triclosan"
+   ],
+   "reason": "Antimicrobiano que puede irritar."
+  },
+  {
+   "inci": "Formaldehyde",
+   "aliases": [
+    "formaldehido",
+    "formol"
+   ],
+   "reason": "Alérgeno e irritante."
+  },
+  {
+   "inci": "Citrus Aurantium Amara Flower Oil",
+   "aliases": [
+    "neroli oil",
+    "aceite de neroli"
+   ],
+   "reason": "Aceite esencial con linalol."
+  }
+ ],
+ "pregnancy": [
+  {
+   "inci": "Retinol",
+   "level": "avoid",
+   "aliases": [
+    "vitamina a",
+    "retinol (vitamina a)"
+   ],
+   "reason": "Retinoide: se recomienda evitar la vitamina A tópica en dosis altas durante el embarazo."
+  },
+  {
+   "inci": "Retinyl Palmitate",
+   "level": "avoid",
+   "aliases": [
+    "palmitato de retinilo",
+    "palmitato de retinol"
+   ],
+   "reason": "Derivado de la vitamina A; se evita por precaución."
+  },
+  {
+   "inci": "Retinyl Acetate",
+   "level": "avoid",
+   "aliases": [
+    "acetato de retinilo"
+   ],
+   "reason": "Derivado de la vitamina A; se evita por precaución."
+  },
+  {
+   "inci": "Retinyl Linoleate",
+   "level": "avoid",
+   "aliases": [
+    "linoleato de retinilo"
+   ],
+   "reason": "Derivado de la vitamina A; se evita por precaución."
+  },
+  {
+   "inci": "Retinaldehyde",
+   "level": "avoid",
+   "aliases": [
+    "retinal",
+    "retinaldehido"
+   ],
+   "reason": "Retinoide; evitar durante el embarazo."
+  },
+  {
+   "inci": "Retinoic Acid",
+   "level": "avoid",
+   "aliases": [
+    "tretinoin",
+    "tretinoina",
+    "acido retinoico",
+    "all-trans retinoic acid"
+   ],
+   "reason": "Retinoide con riesgo teratogénico; contraindicado."
+  },
+  {
+   "inci": "Adapalene",
+   "level": "avoid",
+   "aliases": [
+    "adapaleno"
+   ],
+   "reason": "Retinoide; no recomendado en el embarazo."
+  },
+  {
+   "inci": "Tazarotene",
+   "level": "avoid",
+   "aliases": [
+    "tazaroteno"
+   ],
+   "reason": "Retinoide; contraindicado en el embarazo."
+  },
+  {
+   "inci": "Isotretinoin",
+   "level": "avoid",
+   "aliases": [
+    "isotretinoina"
+   ],
+   "reason": "Retinoide teratogénico; contraindicado."
+  },
+  {
+   "inci": "Hydroxypinacolone Retinoate",
+   "level": "avoid",
+   "aliases": [
+    "retinoato de hidroxipinacolona",
+    "hpr"
+   ],
+   "reason": "Retinoide de nueva generación; se evita por precaución."
+  },
+  {
+   "inci": "Hydroquinone",
+   "level": "avoid",
+   "aliases": [
+    "hidroquinona"
+   ],
+   "reason": "Alta absorción sistémica; se evita en el embarazo."
+  },
+  {
+   "inci": "Oxybenzone",
+   "level": "avoid",
+   "aliases": [
+    "benzophenone-3",
+    "benzofenona-3",
+    "oxibenzona"
+   ],
+   "reason": "Filtro químico con actividad hormonal; se recomienda evitarlo."
+  },
+  {
+   "inci": "Octocrylene",
+   "level": "caution",
+   "aliases": [
+    "octocrileno"
+   ],
+   "reason": "Filtro químico; datos limitados, se prefieren filtros minerales."
+  },
+  {
+   "inci": "Homosalate",
+   "level": "caution",
+   "aliases": [
+    "homosalato"
+   ],
+   "reason": "Filtro químico con posible actividad hormonal."
+  },
+  {
+   "inci": "Octinoxate",
+   "level": "caution",
+   "aliases": [
+    "ethylhexyl methoxycinnamate",
+    "octil metoxicinamato",
+    "metoxicinamato de etilhexilo",
+    "octyl methoxycinnamate"
+   ],
+   "reason": "Filtro químico con posible actividad hormonal."
+  },
+  {
+   "inci": "Octisalate",
+   "level": "caution",
+   "aliases": [
+    "ethylhexyl salicylate",
+    "etilhexil salicilato",
+    "octyl salicylate"
+   ],
+   "reason": "Filtro químico; se prefieren filtros minerales por precaución."
+  },
+  {
+   "inci": "Avobenzone",
+   "level": "caution",
+   "aliases": [
+    "butyl methoxydibenzoylmethane",
+    "avobenzona"
+   ],
+   "reason": "Filtro químico; datos limitados en el embarazo."
+  },
+  {
+   "inci": "4-Methylbenzylidene Camphor",
+   "level": "caution",
+   "aliases": [
+    "4-mbc",
+    "metilbencilideno alcanfor"
+   ],
+   "reason": "Filtro con posible actividad hormonal."
+  },
+  {
+   "inci": "Salicylic Acid",
+   "level": "caution",
+   "aliases": [
+    "acido salicilico",
+    "bha"
+   ],
+   "reason": "En concentraciones altas o peelings, evitar; en productos de uso diario a baja dosis suele considerarse aceptable."
+  },
+  {
+   "inci": "Methylparaben",
+   "level": "caution",
+   "aliases": [
+    "metilparaben",
+    "metilparabeno",
+    "methyl paraben"
+   ],
+   "reason": "Parabeno con posible actividad hormonal débil; se limita por precaución."
+  },
+  {
+   "inci": "Propylparaben",
+   "level": "caution",
+   "aliases": [
+    "propilparaben",
+    "propilparabeno",
+    "propyl paraben"
+   ],
+   "reason": "Parabeno con posible actividad hormonal débil."
+  },
+  {
+   "inci": "Butylparaben",
+   "level": "caution",
+   "aliases": [
+    "butilparaben",
+    "butilparabeno",
+    "butyl paraben"
+   ],
+   "reason": "Parabeno con posible actividad hormonal débil."
+  },
+  {
+   "inci": "Ethylparaben",
+   "level": "caution",
+   "aliases": [
+    "etilparaben",
+    "etilparabeno",
+    "ethyl paraben"
+   ],
+   "reason": "Parabeno con posible actividad hormonal débil."
+  },
+  {
+   "inci": "Isobutylparaben",
+   "level": "caution",
+   "aliases": [
+    "isobutilparabeno"
+   ],
+   "reason": "Parabeno con posible actividad hormonal débil."
+  },
+  {
+   "inci": "DMDM Hydantoin",
+   "level": "avoid",
+   "aliases": [
+    "dmdm hidantoina"
+   ],
+   "reason": "Liberador de formaldehído."
+  },
+  {
+   "inci": "Imidazolidinyl Urea",
+   "level": "avoid",
+   "aliases": [
+    "urea imidazolidinil"
+   ],
+   "reason": "Liberador de formaldehído."
+  },
+  {
+   "inci": "Diazolidinyl Urea",
+   "level": "avoid",
+   "aliases": [
+    "urea diazolidinil"
+   ],
+   "reason": "Liberador de formaldehído."
+  },
+  {
+   "inci": "Quaternium-15",
+   "level": "avoid",
+   "aliases": [
+    "cuaternio-15"
+   ],
+   "reason": "Liberador de formaldehído."
+  },
+  {
+   "inci": "Bronopol",
+   "level": "avoid",
+   "aliases": [
+    "2-bromo-2-nitropropane-1,3-diol"
+   ],
+   "reason": "Liberador de formaldehído."
+  },
+  {
+   "inci": "Formaldehyde",
+   "level": "avoid",
+   "aliases": [
+    "formaldehido",
+    "formol"
+   ],
+   "reason": "Irritante y posible carcinógeno; se evita."
+  },
+  {
+   "inci": "Dibutyl Phthalate",
+   "level": "avoid",
+   "aliases": [
+    "dbp",
+    "ftalato de dibutilo"
+   ],
+   "reason": "Ftalato con efectos sobre el desarrollo reproductivo."
+  },
+  {
+   "inci": "Diethyl Phthalate",
+   "level": "caution",
+   "aliases": [
+    "dep",
+    "ftalato de dietilo"
+   ],
+   "reason": "Ftalato; se evita por precaución."
+  },
+  {
+   "inci": "Toluene",
+   "level": "avoid",
+   "aliases": [
+    "tolueno"
+   ],
+   "reason": "Disolvente con toxicidad para el desarrollo."
+  },
+  {
+   "inci": "Triclosan",
+   "level": "caution",
+   "aliases": [
+    "triclosan"
+   ],
+   "reason": "Posible disruptor endocrino; se evita por precaución."
+  },
+  {
+   "inci": "Resorcinol",
+   "level": "caution",
+   "aliases": [
+    "resorcinol"
+   ],
+   "reason": "Se absorbe por la piel; se evita en uso prolongado."
+  },
+  {
+   "inci": "Lead Acetate",
+   "level": "avoid",
+   "aliases": [
+    "acetato de plomo"
+   ],
+   "reason": "Metal pesado; evitar."
+  },
+  {
+   "inci": "Thioglycolic Acid",
+   "level": "avoid",
+   "aliases": [
+    "acido tioglicolico",
+    "thioglycolate"
+   ],
+   "reason": "Presente en depilatorios y alisadores; se evita."
+  },
+  {
+   "inci": "Benzoyl Peroxide",
+   "level": "caution",
+   "aliases": [
+    "peroxido de benzoilo"
+   ],
+   "reason": "Absorción baja; se suele considerar aceptable pero consulta a tu médico."
+  },
+  {
+   "inci": "Ammonium Thioglycolate",
+   "level": "avoid",
+   "aliases": [
+    "tioglicolato de amonio"
+   ],
+   "reason": "Alisadores y permanentes; se evita en el embarazo."
+  },
+  {
+   "inci": "Lavandula Angustifolia Oil",
+   "level": "caution",
+   "aliases": [
+    "lavender oil",
+    "aceite de lavanda"
+   ],
+   "reason": "Algunos aceites esenciales se evitan por precaución en el primer trimestre."
+  },
+  {
+   "inci": "Salvia Officinalis Oil",
+   "level": "avoid",
+   "aliases": [
+    "sage oil",
+    "aceite de salvia"
+   ],
+   "reason": "Aceite esencial con tuyona; se evita en el embarazo."
+  },
+  {
+   "inci": "Mentha Pulegium Oil",
+   "level": "avoid",
+   "aliases": [
+    "pennyroyal oil",
+    "aceite de poleo"
+   ],
+   "reason": "Aceite esencial con pulegona, tóxico en el embarazo."
+  },
+  {
+   "inci": "Juniperus Sabina Oil",
+   "level": "avoid",
+   "aliases": [
+    "savin oil",
+    "aceite de sabina"
+   ],
+   "reason": "Aceite esencial abortivo; evitar."
+  },
+  {
+   "inci": "Phenoxyethanol",
+   "level": "caution",
+   "aliases": [
+    "fenoxietanol"
+   ],
+   "reason": "Generalmente seguro a las dosis de uso cosmético; se vigila en bebés y uso extenso."
+  }
+ ]
+}
