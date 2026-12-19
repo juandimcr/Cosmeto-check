@@ -253,3 +253,6 @@ details[open] .caret { transform: rotate(180deg); }
   .brand-name { font-size: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.missing-link { margin: 0; font-size: 0.8125rem; text-align: center; }
+.missing-link a { color: var(--muted, #5b6b66); text-decoration: underline; }

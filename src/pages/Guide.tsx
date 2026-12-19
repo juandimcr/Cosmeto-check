@@ -67,7 +67,7 @@ export function Guide() {
 
       <section aria-labelledby="g-db">
         <h2 id="g-db">Base de ingredientes</h2>
-        <p class="muted">{database.comedogenic.length} ingredientes con grado, {database.irritants.length} irritantes y {database.pregnancy.length} para embarazo.</p>
+        <p class="muted">{database.comedogenic.length} ingredientes con grado, {database.irritants.length} irritantes y {database.pregnancy.length} para embarazo. Si un ingrediente sale como «Sin datos», no figura en la base; puedes avisarnos desde la pantalla de resultado.</p>
         <label class="field-label" for="gq">Buscar ingrediente</label>
         <input id="gq" class="text" type="search" autocomplete="off" autocapitalize="off" spellcheck={false} placeholder="Ej. coco, myristate, parfum…" value={q} onInput={(e) => { setQ((e.currentTarget as HTMLInputElement).value); setLimit(PAGE); }} />
         <div class="filters" role="group" aria-label="Filtrar la tabla">

@@ -4,6 +4,7 @@ import { decodeList } from '../lib/codec';
 import { evaluateText, type IngredientResult, type Level } from '../lib/evaluate';
 import { setDraft } from '../lib/draft';
 import { shareLink } from '../lib/share';
+import { missingIssueUrl } from '../lib/issue';
 import { GradeChip, IrritantChip, PregnancyChip, LEVEL_LABEL } from '../components/Chips';
 import { Share, Edit, Plus, Star, Chevron } from '../components/Icons';
 
@@ -109,6 +110,10 @@ export function Result({ enc, productName }: { enc: string; productName: string 
         {shown.length === 0 && <li class="empty">Ningún ingrediente en esta categoría.</li>}
         {shown.map((it) => <IngredientRow key={it.index} it={it} />)}
       </ol>
+
+      {ev.unrecognized > 0 && (
+        <p class="missing-link"><a href={missingIssueUrl(items.filter((i) => !i.matched).map((i) => i.name))} target="_blank" rel="noopener noreferrer">¿Falta un ingrediente? Avísanos</a></p>
+      )}
 
       <aside class="disclaimer">
         <strong>Orientativo.</strong> La comedogenicidad depende de la concentración, la fórmula completa y cada piel; las escalas son de estudios antiguos. Esto no sustituye el consejo de un dermatólogo o de tu médico. <a href="#/guia">Cómo se interpreta</a>
