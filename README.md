@@ -39,7 +39,7 @@ El resultado es 100 % estático (`dist/`). Con `base: './'` funciona en cualquie
 
 ## Datos
 
-`src/data/ingredients.json` es una compilación propia a partir de las clasificaciones publicadas de comedogenicidad (Fulton 1976 y 1984; Morris y Kwan 1983; Draelos y DiNardo 2006; Lab Muffin 2019), más listas de irritantes y de ingredientes a evitar en el embarazo con su motivo. Los valores son aproximados y pueden diferir entre fuentes. Los datos de productos vienen de Open Beauty Facts (ODbL) y pueden estar incompletos.
+`src/data/ingredients.json` (más de 1.000 ingredientes con grado de comedogenicidad, unos 165 irritantes y 125 avisos de embarazo) es una compilación propia a partir de las clasificaciones publicadas de comedogenicidad (Fulton 1976 y 1984; Morris y Kwan 1983; Draelos y DiNardo 2006; Lab Muffin 2019), más listas de irritantes y de ingredientes a evitar en el embarazo con su motivo. Los valores son aproximados y pueden diferir entre fuentes. Los datos de productos vienen de Open Beauty Facts (ODbL) y pueden estar incompletos.
 
 ## Aviso
 
